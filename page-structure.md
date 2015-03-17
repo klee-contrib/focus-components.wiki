@@ -1,0 +1,3 @@
+- Un dossier par écran
+- Un fichier index.js qui est le point d'entrée
+- 
