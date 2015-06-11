@@ -4,7 +4,7 @@ You can use a personnal list with the selectFor field. That allow you to filter 
 
 To do that you first have to initialize your list, and put it in the state of your component. Here we'll create a static list:
 
-
+```javascript
     getInitialState: function getInitialStateDonneeDescription(){
             var moduleList;
         
@@ -29,3 +29,4 @@ To do that you first have to initialize your list, and put it in the state of yo
 
             }
         }
+```
