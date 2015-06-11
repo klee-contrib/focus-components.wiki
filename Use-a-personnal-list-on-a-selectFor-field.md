@@ -30,3 +30,15 @@ To do that you first have to initialize your list, and put it in the state of yo
             };
         }
 ```
+
+Now you can use it in your selectFor field. You just have to use your list name and to reference the //refContainer// with your new //refList// object:
+
+```javascript
+renderContent: function render(){
+
+        return (
+                <Block title={i18n.t('donnee.description.title')} actions={this._renderActions}>
+                  <div>{this.selectFor('module', listName='moduleList', {refContainer:this.state.refList})}</div>             
+                </Block>
+        );
+```
