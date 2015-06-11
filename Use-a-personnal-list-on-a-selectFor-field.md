@@ -23,10 +23,10 @@ To do that you first have to initialize your list, and put it in the state of yo
                 }
             ];
 
-            return {refList: {
-                moduleList: moduleList
+            return {
+                refList: {
+                    moduleList: moduleList
                 }
-
-            }
+            };
         }
 ```
