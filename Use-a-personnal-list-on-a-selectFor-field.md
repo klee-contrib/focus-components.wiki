@@ -31,7 +31,7 @@ To do that you first have to initialize your list, and put it in the state of yo
         }
 ```
 
-Now you can use it in your selectFor field. You just have to use your list name and to reference the //refContainer// with your new //refList// object:
+Now you can use it in your selectFor field. You just have to use your list name and to reference the _refContainer_ with your new _refList_ object:
 
 ```javascript
 renderContent: function render(){
